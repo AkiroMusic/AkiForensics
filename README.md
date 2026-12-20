@@ -35,6 +35,24 @@ When the automated legs leave a verdict-moving gap, the engine emits **task card
 - Python ≥ 3.11 with `numpy`, `scipy`, `matplotlib`
 - `ffmpeg` / `ffprobe` on PATH
 
+## Local Workbench · 本地工作台
+
+A local browser workbench wraps the engine: import audio, watch automatic
+analysis, follow one RX step at a time, attach screenshots for a model-written
+draft, confirm observations, and export a revision-bound report. No Markdown
+sheets, IDs, or JSON fields in the main path. / 本地浏览器工作台：导入音频 → 自动分析 → 单步复核 → 截图草稿 → 一次确认 → 导出；主流程不再填表。
+
+```bash
+python -m pip install ".[workbench]"
+python -m akiforensics workbench          # opens 127.0.0.1 with a session token
+```
+
+Requirements: Python ≥3.11 and ffmpeg/ffprobe on PATH; Node only to build
+`web/dist`. Start/stop script: `scripts/start.cmd`. Full manual:
+`docs/WORKBENCH_MANUAL.md`; acceptance record: `docs/WORKBENCH_ACCEPTANCE.md`.
+
+运行需要 Python 与 ffmpeg；Node 仅构建界面时需要。完整说明见 `docs/WORKBENCH_MANUAL.md`。
+
 ## Usage · 用法
 
 ```bash

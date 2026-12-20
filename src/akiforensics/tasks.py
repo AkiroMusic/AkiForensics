@@ -60,8 +60,10 @@ def _band_center_segment(analysis: dict, lo_hz: float, hi_hz: float,
 def _load_uvr_registry() -> dict:
     """Load config/uvr_models.toml from the repo config dir (empty if absent)."""
     import tomllib
-    p = Path(__file__).resolve().parents[2] / "config" / "uvr_models.toml"
-    if not p.exists():
+    candidates = [Path(__file__).resolve().parents[2] / "config" / "uvr_models.toml",
+                  Path(__file__).resolve().parent / "config" / "uvr_models.toml"]
+    p = next((c for c in candidates if c.exists()), None)
+    if p is None:
         return {}
     with open(p, "rb") as f:
         return tomllib.load(f)

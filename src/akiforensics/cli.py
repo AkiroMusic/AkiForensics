@@ -114,6 +114,12 @@ def cmd_calibrate(args) -> int:
     return 0
 
 
+def cmd_workbench(args) -> int:
+    from .workbench.launch import launch
+    return launch(data_dir=args.data_dir, port=args.port,
+                  open_browser=not args.no_browser)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="akiforensics",
                                  description="AI-generated music forensics")
@@ -140,6 +146,13 @@ def main(argv=None) -> int:
                         "from the blanks; --task-id required)")
     m.add_argument("--task-id", help="task id when using --operator-md")
     m.set_defaults(func=cmd_merge_submission)
+
+    w = sub.add_parser("workbench",
+                       help="start the local investigation workbench")
+    w.add_argument("--data-dir", help="local data directory")
+    w.add_argument("--port", type=int, default=0)
+    w.add_argument("--no-browser", action="store_true")
+    w.set_defaults(func=cmd_workbench)
 
     c = sub.add_parser("calibrate",
                        help="EXPERIMENTAL: suggest thresholds from reference corpora")

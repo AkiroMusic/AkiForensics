@@ -19,4 +19,17 @@ Thumbs.db
 .DS_Store
 
 # Local calibration corpora (private, never commit)
-corpus/
+/corpus/
+
+# Local workbench development
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.superpowers/
+acceptance_results.json
+
+# Generated package data / build outputs
+/web/dist/
+/src/akiforensics/config/
+/src/akiforensics/web_dist/

@@ -1,0 +1,21 @@
+{
+  "release": "v0.4.0-workbench",
+  "files": {
+    "AkiForensics-v0.4.0-workbench.zip": {
+      "sha256": "a5188c4bd932ebef48a40171c0b2878eec7bcb3e49af83c18083ef31534612bd",
+      "bytes": 259114
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "0fe90446f246c1981df929cfca4e998d9fc361211f128c147ef3588f56a5e75a",
+      "bytes": 2307
+    },
+    "WORKBENCH_ACCEPTANCE.md": {
+      "sha256": "1754c3a9fad4961e3efcd94538059f6edbb4c84d223875f9d526bc6ddce6ccbf",
+      "bytes": 2127
+    },
+    "WORKBENCH_MANUAL.md": {
+      "sha256": "73ae517f735808fc7c8db446c8206c4b4cc7844a2e532d3c346d4562a777d5f4",
+      "bytes": 3826
+    }
+  }
+}

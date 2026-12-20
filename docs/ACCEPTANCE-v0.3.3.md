@@ -10,7 +10,7 @@
 # v0.3.3 — original acceptance record (v0.3.2 验收执行记录)
 
 Date: 2026-11-07 · Executor: development-side AI · Method: `run_acceptance.py`
-against REAL audio (Suno "Echo in the Prism", commercial demo) + real engine +
+against REAL audio (confirmed AI-generated reference track) + real engine +
 real rendered HTML + real merge path. Commit SHA: see git log at v0.3.3.
 
 Result: **11/12 PASS, 1 PENDING-OWNER** (the human RX 12 session — by

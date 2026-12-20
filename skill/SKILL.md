@@ -5,7 +5,9 @@ description: Detect AI-generated (Suno-style) music from an audio file — foren
 
 # AkiForensics — AI-generated music forensics
 
-Tool location: `E:\Code\Akiro Project\AkiForensics\` (engine in `src/akiforensics`, thresholds in `config/thresholds.toml`, protocols in `docs/`).
+Tool location: this repository (engine in `src/akiforensics`, thresholds in
+`config/thresholds.toml`, protocols in `docs/`, workbench UI in `web/`). Install
+with `python -m pip install ".[workbench]"`; the CLI works from any directory.
 
 ## Workflow
 
